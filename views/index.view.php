@@ -1,20 +1,13 @@
-<!DOCTYPE html>
-<html lang="nl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PHP Boodschappenlijst</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<?php require('partials/header.php') ?>
+<?php require('partials/nav.php') ?>
 
-
-<body>
+    <h1>Boodschappenlijst</h1>
     <table class="table">
         <tr>
             <th>Product</th>
-            <th>Prijs</th>
-            <th>Hoeveelheid</th>
-            <th>Subtotaal</th>
+            <th>Price</th>
+            <th>Amount</th>
+            <th>Subtotal</th>
         </tr>
         <?php foreach ($products as $product) : ?>
             <tr>
@@ -26,13 +19,9 @@
         <?php endforeach; ?>
         
         <tr>
-            <td colspan="3">Totaal</td>
+            <td colspan="3">Total</td>
             <td id="totalCost"><?=$totalAmount; ?></td>
         </tr>
     </table>
 
-
-    
-  <script src="script.js"></script>
-</body>
-</html>
+<?php require('partials/footer.php') ?>    

@@ -18,3 +18,11 @@ th {
 .price {
     text-align: right;
 }
+
+.bold {
+    font-weight: bold;
+}
+
+.normal {
+    font-weight: 400;
+}

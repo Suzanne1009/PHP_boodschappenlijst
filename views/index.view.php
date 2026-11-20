@@ -13,8 +13,8 @@
             <tr>
                 <th><?= $product["name"]; ?></th>
                 <td class="productPrice"><?= $product["price"]; ?></td>
-                <td class="productQuantity"><?= $product["amount"]; ?></td>
-                <td class="productTotalCost"><?= $product["amount"] * $product["price"]; ?></td>
+                <td class="productQuantity"><?= $product["quantity"]; ?></td>
+                <td class="productTotalCost"><?= $product["quantity"] * $product["price"]; ?></td>
             </tr>
         <?php endforeach; ?>
         

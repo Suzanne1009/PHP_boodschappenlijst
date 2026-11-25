@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . "/../config.php";
+require __DIR__ . "/../index.php";
 
 //Berekenen van totaal:
 $totalAmount = array_reduce($products, function ($carry, $product) {

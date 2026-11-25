@@ -1,4 +1,11 @@
 <?php
-require __DIR__ . "/Database.php";
-$db = new Database();
-$products = $db->query("SELECT * FROM groceries;")->fetchAll(PDO::FETCH_ASSOC);
+
+return [
+    'database' => [
+        'host' => 'localhost',
+        'port' => 3306,
+        'dbname' => 'groceries_suzanne',
+        'charset' => 'utf8mb4'
+    ]
+];
+            

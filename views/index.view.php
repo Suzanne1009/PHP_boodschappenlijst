@@ -11,10 +11,10 @@
         </tr>
         <?php foreach ($products as $product) : ?>
             <tr>
-                <th><?= $product["name"]; ?></th>
-                <td class="productPrice"><?= $product["price"]; ?></td>
-                <td class="productQuantity"><?= $product["quantity"]; ?></td>
-                <td class="productTotalCost"><?= $product["quantity"] * $product["price"]; ?></td>
+                <th><?= htmlspecialchars($product["name"]); ?></th>
+                <td class="productPrice"><?= htmlspecialchars($product["price"]); ?></td>
+                <td class="productQuantity"><?= htmlspecialchars($product["quantity"]); ?></td>
+                <td class="productTotalCost"><?= htmlspecialchars($product["quantity"]) * htmlspecialchars($product["price"]); ?></td>
             </tr>
         <?php endforeach; ?>
         

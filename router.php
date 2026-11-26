@@ -2,11 +2,7 @@
 
 $uri = parse_url($_SERVER['REQUEST_URI'])['path'];
 
-
-$routes = [
-    "/" => "controllers/index.php",
-    "/create" => "controllers/create.php"
-];
+$routes = require('routes.php');
 
 function abort($code = 404){
     require "views/{$code}.php";
